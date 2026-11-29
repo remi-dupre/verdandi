@@ -21,6 +21,7 @@ CATEGORY_MAPPING = {
     "truck": [*"🚚🚛📦📨", "livraison", "commande"],
     "pencil": [*"✏️📝📄", "signature"],
     "coin": [*"🪙💲💰💸💴💵💶💷💳", "prêt", "emprunt"],
+    "beach": [*"🌴🏖️🏖⛱", "plage", "congé"],
 }
 
 
